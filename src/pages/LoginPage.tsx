@@ -88,7 +88,7 @@ export const LoginPage: React.FC = () => {
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               placeholder="student@example.com"
-              className="w-full pl-9 pr-3 py-2.5 rounded-xl border border-[#F3E6D5] text-sm placeholder:text-stone-400 focus:outline-none focus:ring-2 focus:ring-[#800020] focus:border-[#800020] transition-all bg-white"
+              className="w-full pl-9 pr-3 py-2.5 rounded-xl border border-theme-border text-sm placeholder:text-stone-400 focus:outline-none focus:ring-2 focus:ring-theme-teal focus:border-theme-teal transition-all bg-white"
             />
           </div>
         </div>
@@ -101,7 +101,7 @@ export const LoginPage: React.FC = () => {
             </label>
             <Link
               to="/forgot-password"
-              className="text-xs font-semibold text-[#800020] hover:text-[#660018] hover:underline"
+              className="text-xs font-semibold text-theme-teal hover:text-theme-text hover:underline"
             >
               Forgot password?
             </Link>
@@ -116,7 +116,7 @@ export const LoginPage: React.FC = () => {
               value={password}
               onChange={(e) => setPassword(e.target.value)}
               placeholder="••••••••••••"
-              className="w-full pl-9 pr-10 py-2.5 rounded-xl border border-[#F3E6D5] text-sm placeholder:text-stone-400 focus:outline-none focus:ring-2 focus:ring-[#800020] focus:border-[#800020] transition-all bg-white"
+              className="w-full pl-9 pr-10 py-2.5 rounded-xl border border-theme-border text-sm placeholder:text-stone-400 focus:outline-none focus:ring-2 focus:ring-theme-teal focus:border-theme-teal transition-all bg-white"
             />
             <button
               type="button"
@@ -136,7 +136,7 @@ export const LoginPage: React.FC = () => {
             variant="primary"
             size="md"
             disabled={loading}
-            className="w-full justify-center shadow-md shadow-[#800020]/20 hover:shadow-[#800020]/30"
+            className="w-full justify-center shadow-md shadow-theme-teal/20 hover:shadow-theme-teal/30"
           >
             {loading ? (
               <span className="flex items-center gap-2">
@@ -150,9 +150,9 @@ export const LoginPage: React.FC = () => {
         </div>
 
         {/* Signup Switch */}
-        <div className="text-center text-xs text-stone-500 pt-3 border-t border-[#F3E6D5]">
+        <div className="text-center text-xs text-stone-500 pt-3 border-t border-theme-border">
           Don't have an account yet?{' '}
-          <Link to="/signup" className="text-[#800020] font-semibold hover:underline">
+          <Link to="/signup" className="text-theme-teal font-semibold hover:underline">
             Create an account
           </Link>
         </div>

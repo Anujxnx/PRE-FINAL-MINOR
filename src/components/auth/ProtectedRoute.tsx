@@ -13,12 +13,12 @@ export const ProtectedRoute: React.FC<ProtectedRouteProps> = ({ children }) => {
 
   if (loading) {
     return (
-      <div className="min-h-screen bg-slate-50 flex flex-col items-center justify-center p-4">
-        <div className="w-12 h-12 rounded-2xl bg-indigo-600 flex items-center justify-center text-white shadow-lg shadow-indigo-200 animate-pulse mb-4">
+      <div className="theme-teal flex min-h-screen flex-col items-center justify-center bg-theme-background p-4">
+        <div className="mb-4 flex h-12 w-12 animate-pulse items-center justify-center rounded-2xl bg-theme-teal text-theme-text shadow-lg shadow-theme-teal/30">
           <Compass className="w-7 h-7 animate-spin" />
         </div>
-        <p className="text-sm font-semibold text-slate-700">Verifying session...</p>
-        <p className="text-xs text-slate-400 mt-1">Checking secure authentication state</p>
+        <p className="text-sm font-semibold text-theme-text">Verifying session...</p>
+        <p className="mt-1 text-xs text-stone-500">Checking secure authentication state</p>
       </div>
     )
   }

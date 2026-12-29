@@ -43,11 +43,11 @@ export const Navbar: React.FC = () => {
     <header
       className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 ${
         scrolled
-          ? 'bg-[#FFF9F2]/90 backdrop-blur-md border-b border-[#F3E6D5] shadow-xs'
-          : 'bg-transparent'
+          ? 'bg-theme-background/95 backdrop-blur-md border-b border-theme-border shadow-xs'
+          : 'bg-theme-background/80 backdrop-blur-md'
       }`}
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="w-full px-4 sm:px-6 lg:px-8 xl:px-10">
         <div className="flex items-center justify-between h-20">
           
           {/* Logo & Platform Name */}
@@ -56,14 +56,14 @@ export const Navbar: React.FC = () => {
             className="flex items-center gap-2.5 group cursor-pointer focus:outline-none"
             onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
           >
-            <div className="w-10 h-10 rounded-xl bg-[#800020] flex items-center justify-center text-[#FFF9F2] shadow-md shadow-[#800020]/25 group-hover:scale-105 transition-transform duration-200">
+            <div className="w-10 h-10 rounded-xl bg-theme-teal flex items-center justify-center text-white shadow-md shadow-theme-teal/25 group-hover:scale-105 transition-transform duration-200">
               <Compass className="w-6 h-6 stroke-[2.2]" />
             </div>
             <div className="flex flex-col">
-              <span className="font-bold text-xl tracking-tight text-stone-900 group-hover:text-[#800020] transition-colors">
+              <span className="font-bold text-xl tracking-tight text-theme-text group-hover:text-theme-teal transition-colors">
                 Advisora
               </span>
-              <span className="text-[10px] font-semibold uppercase tracking-wider text-[#D45060] -mt-1">
+              <span className="text-[10px] font-semibold uppercase tracking-wider text-theme-teal -mt-1">
                 Career Exploration
               </span>
             </div>
@@ -76,25 +76,25 @@ export const Navbar: React.FC = () => {
                 if (location.pathname !== '/') navigate('/')
                 window.scrollTo({ top: 0, behavior: 'smooth' })
               }}
-              className="px-3.5 py-2 text-sm font-medium text-stone-700 hover:text-[#800020] rounded-lg hover:bg-[#F3E6D5]/50 transition-colors cursor-pointer"
+              className="px-3.5 py-2 text-sm font-medium text-theme-text hover:text-theme-teal rounded-lg hover:bg-theme-soft-lemon/70 transition-colors cursor-pointer"
             >
               Home
             </button>
             <button
               onClick={() => scrollToSection('about')}
-              className="px-3.5 py-2 text-sm font-medium text-stone-700 hover:text-[#800020] rounded-lg hover:bg-[#F3E6D5]/50 transition-colors cursor-pointer"
+              className="px-3.5 py-2 text-sm font-medium text-theme-text hover:text-theme-teal rounded-lg hover:bg-theme-soft-lemon/70 transition-colors cursor-pointer"
             >
               About
             </button>
             <button
               onClick={() => scrollToSection('how-it-works')}
-              className="px-3.5 py-2 text-sm font-medium text-stone-700 hover:text-[#800020] rounded-lg hover:bg-[#F3E6D5]/50 transition-colors cursor-pointer"
+              className="px-3.5 py-2 text-sm font-medium text-theme-text hover:text-theme-teal rounded-lg hover:bg-theme-soft-lemon/70 transition-colors cursor-pointer"
             >
               How It Works
             </button>
             <button
               onClick={() => scrollToSection('features')}
-              className="px-3.5 py-2 text-sm font-medium text-stone-700 hover:text-[#800020] rounded-lg hover:bg-[#F3E6D5]/50 transition-colors cursor-pointer"
+              className="px-3.5 py-2 text-sm font-medium text-theme-text hover:text-theme-teal rounded-lg hover:bg-theme-soft-lemon/70 transition-colors cursor-pointer"
             >
               Features
             </button>
@@ -105,10 +105,10 @@ export const Navbar: React.FC = () => {
             {user ? (
               <>
                 <Button
-                  variant="outline"
+                  variant="primary"
                   size="sm"
                   onClick={() => navigate('/dashboard')}
-                  icon={<LayoutDashboard className="w-4 h-4 text-[#800020]" />}
+                  icon={<LayoutDashboard className="w-4 h-4 text-white" />}
                 >
                   Dashboard
                 </Button>
@@ -117,7 +117,7 @@ export const Navbar: React.FC = () => {
                   size="sm"
                   onClick={handleLogout}
                   icon={<LogOut className="w-4 h-4 text-stone-400" />}
-                  className="text-stone-600 hover:text-[#800020]"
+                  className="text-stone-600 hover:text-theme-teal"
                 >
                   Logout
                 </Button>
@@ -128,7 +128,7 @@ export const Navbar: React.FC = () => {
                   variant="ghost"
                   size="sm"
                   onClick={() => navigate('/login')}
-                  className="text-stone-800 font-semibold hover:text-[#800020]"
+                  className="text-stone-800 font-semibold hover:text-theme-teal"
                 >
                   Login
                 </Button>
@@ -148,7 +148,7 @@ export const Navbar: React.FC = () => {
           <div className="flex md:hidden items-center">
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="p-2 rounded-xl text-stone-700 hover:text-[#800020] hover:bg-[#F3E6D5]/50 focus:outline-none"
+              className="p-2 rounded-xl text-theme-text hover:text-theme-teal hover:bg-theme-soft-lemon/70 focus:outline-none"
               aria-label="Toggle menu"
             >
               {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -160,7 +160,7 @@ export const Navbar: React.FC = () => {
 
       {/* Mobile Dropdown Menu */}
       {mobileMenuOpen && (
-        <div className="md:hidden border-b border-[#F3E6D5] bg-[#FFF9F2]/98 backdrop-blur-lg px-4 pt-2 pb-6 space-y-3 shadow-lg">
+        <div className="md:hidden border-b border-theme-soft-lemon bg-theme-background/98 backdrop-blur-lg px-4 pt-2 pb-6 space-y-3 shadow-lg">
           <div className="space-y-1">
             <button
               onClick={() => {
@@ -168,31 +168,31 @@ export const Navbar: React.FC = () => {
                 if (location.pathname !== '/') navigate('/')
                 window.scrollTo({ top: 0, behavior: 'smooth' })
               }}
-              className="w-full text-left px-3.5 py-2.5 text-base font-medium text-stone-800 hover:bg-[#F3E6D5]/50 rounded-lg cursor-pointer"
+              className="w-full text-left px-3.5 py-2.5 text-base font-medium text-theme-text hover:bg-theme-soft-lemon/70 rounded-lg cursor-pointer"
             >
               Home
             </button>
             <button
               onClick={() => scrollToSection('about')}
-              className="w-full text-left px-3.5 py-2.5 text-base font-medium text-stone-800 hover:bg-[#F3E6D5]/50 rounded-lg cursor-pointer"
+              className="w-full text-left px-3.5 py-2.5 text-base font-medium text-theme-text hover:bg-theme-soft-lemon/70 rounded-lg cursor-pointer"
             >
               About
             </button>
             <button
               onClick={() => scrollToSection('how-it-works')}
-              className="w-full text-left px-3.5 py-2.5 text-base font-medium text-stone-800 hover:bg-[#F3E6D5]/50 rounded-lg cursor-pointer"
+              className="w-full text-left px-3.5 py-2.5 text-base font-medium text-theme-text hover:bg-theme-soft-lemon/70 rounded-lg cursor-pointer"
             >
               How It Works
             </button>
             <button
               onClick={() => scrollToSection('features')}
-              className="w-full text-left px-3.5 py-2.5 text-base font-medium text-stone-800 hover:bg-[#F3E6D5]/50 rounded-lg cursor-pointer"
+              className="w-full text-left px-3.5 py-2.5 text-base font-medium text-theme-text hover:bg-theme-soft-lemon/70 rounded-lg cursor-pointer"
             >
               Features
             </button>
           </div>
 
-          <div className="pt-3 border-t border-[#F3E6D5] flex flex-col gap-2">
+          <div className="pt-3 border-t border-theme-soft-lemon flex flex-col gap-2">
             {user ? (
               <>
                 <Button

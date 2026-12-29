@@ -12,11 +12,11 @@ export const Badge: React.FC<BadgeProps> = ({
   className = '',
 }) => {
   const variantStyles = {
-    burgundy: 'bg-[#800020]/10 text-[#800020] border-[#800020]/25',
-    coral: 'bg-[#D45060]/10 text-[#D45060] border-[#D45060]/30',
-    cream: 'bg-[#F3E6D5] text-stone-800 border-[#E5D4C0]',
+    burgundy: 'bg-theme-soft-teal text-theme-teal border-theme-teal/25',
+    coral: 'bg-theme-soft-lemon text-theme-teal border-theme-border',
+    cream: 'bg-theme-soft-lemon text-theme-text border-theme-border',
     slate: 'bg-stone-100 text-stone-700 border-stone-200',
-    indigo: 'bg-[#800020]/10 text-[#800020] border-[#800020]/20',
+    indigo: 'bg-theme-soft-teal text-theme-teal border-theme-teal/20',
     emerald: 'bg-emerald-50 text-emerald-800 border-emerald-200/60',
     amber: 'bg-amber-50 text-amber-800 border-amber-200/60',
   }

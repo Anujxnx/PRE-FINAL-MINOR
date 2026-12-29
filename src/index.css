@@ -1,5 +1,22 @@
 @import "tailwindcss";
 
+:root {
+  --theme-teal: #135058;
+  --theme-lemon: #F1F2B5;
+  --theme-gradient: linear-gradient(to right, #135058, #F1F2B5);
+  --theme-background: #F7F8EF;
+  --theme-surface: #FFFFFF;
+  --theme-soft-teal: #E6F0EF;
+  --theme-soft-lemon: #F8F8DC;
+  --theme-border: #DCE6D9;
+  --theme-text: #183A3D;
+  --theme-muted: #607477;
+  --advisora-primary: #800020;
+  --advisora-primary-hover: #660018;
+  --advisora-secondary: #D45060;
+  --advisora-secondary-hover: #c04050;
+}
+
 @theme {
   --color-brand-burgundy: #800020;
   --color-brand-burgundy-dark: #630018;
@@ -10,6 +27,81 @@
   --color-brand-coral: #D45060;
   --color-brand-coral-hover: #BF3E4E;
   --color-brand-coral-light: #FCECEE;
+  --color-theme-teal: var(--theme-teal);
+  --color-theme-lemon: var(--theme-lemon);
+  --color-theme-background: var(--theme-background);
+  --color-theme-surface: var(--theme-surface);
+  --color-theme-soft-teal: var(--theme-soft-teal);
+  --color-theme-soft-lemon: var(--theme-soft-lemon);
+  --color-theme-border: var(--theme-border);
+  --color-theme-text: var(--theme-text);
+  --color-theme-muted: var(--theme-muted);
+}
+
+.theme-teal {
+  --advisora-primary: var(--theme-teal);
+  --advisora-primary-hover: #0F434A;
+  --advisora-secondary: var(--theme-lemon);
+  --advisora-secondary-hover: var(--theme-soft-lemon);
+  color: var(--theme-text);
+}
+
+.theme-teal .text-theme-teal {
+  color: var(--theme-teal);
+}
+
+.teal-gradient {
+  background: #F1F2B5;
+  background: -webkit-linear-gradient(to right, #135058, #F1F2B5);
+  background: var(--theme-gradient);
+}
+
+.theme-teal button[data-button-variant="primary"] {
+  background-color: var(--advisora-primary);
+  color: #FFFFFF;
+  box-shadow: 0 1px 2px color-mix(in srgb, var(--theme-teal) 25%, transparent);
+}
+
+.theme-teal button[data-button-variant="secondary"] {
+  background-color: var(--advisora-secondary);
+  color: var(--theme-text);
+  box-shadow: 0 1px 2px color-mix(in srgb, var(--theme-teal) 15%, transparent);
+}
+
+.theme-teal button[data-button-variant="primary"]:hover {
+  background-color: var(--advisora-primary-hover);
+  color: #FFFFFF;
+  box-shadow: 0 4px 8px color-mix(in srgb, var(--theme-teal) 35%, transparent);
+}
+
+.theme-teal button[data-button-variant="secondary"]:hover {
+  background-color: var(--advisora-secondary-hover);
+  color: var(--theme-text);
+}
+
+.theme-teal button[data-button-variant="outline"] {
+  border-color: var(--theme-border);
+  background-color: var(--theme-surface);
+  color: var(--theme-text);
+}
+
+.theme-teal button[data-button-variant="outline"]:hover {
+  border-color: var(--theme-teal);
+  background-color: var(--theme-soft-teal);
+}
+
+.theme-teal button[data-button-variant="ghost"] {
+  color: var(--theme-text);
+}
+
+.theme-teal button[data-button-variant="ghost"]:hover {
+  color: var(--theme-teal);
+  background-color: var(--theme-soft-lemon);
+}
+
+.theme-teal button[data-button-variant]:focus-visible {
+  outline: 2px solid var(--theme-teal);
+  outline-offset: 2px;
 }
 
 @layer base {
@@ -20,5 +112,10 @@
   body {
     background-color: #FFF9F2;
     color: #262220;
+    min-width: 320px;
+  }
+  #root {
+    min-height: 100vh;
+    width: 100%;
   }
 }

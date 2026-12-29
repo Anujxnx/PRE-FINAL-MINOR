@@ -16,17 +16,17 @@ export const LegalModal: React.FC<LegalModalProps> = ({ isOpen, onClose, type })
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-stone-900/60 backdrop-blur-sm animate-fade-in">
       <div 
-        className="relative w-full max-w-2xl bg-white rounded-2xl shadow-2xl border border-[#F3E6D5] overflow-hidden flex flex-col max-h-[85vh]"
+        className="relative w-full max-w-2xl bg-white rounded-2xl shadow-2xl border border-theme-border overflow-hidden flex flex-col max-h-[85vh]"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Modal Header */}
-        <div className="flex items-center justify-between px-6 py-4 border-b border-[#F3E6D5] bg-[#FFF9F2]">
+        <div className="flex items-center justify-between px-6 py-4 border-b border-theme-border bg-theme-soft-lemon">
           <div className="flex items-center gap-2.5">
-            <div className="p-2 rounded-lg bg-[#800020]/10 text-[#800020]">
+            <div className="p-2 rounded-lg bg-theme-soft-teal text-theme-teal">
               {isPrivacy ? <ShieldCheck className="w-5 h-5" /> : <FileText className="w-5 h-5" />}
             </div>
             <div>
-              <h3 className="font-bold text-stone-900 text-base">
+              <h3 className="font-bold text-theme-text text-base">
                 {isPrivacy ? 'Privacy Policy' : 'Terms and Conditions'}
               </h3>
               <p className="text-xs text-stone-500">Advisora Career Platform • Legal Document</p>
@@ -34,7 +34,7 @@ export const LegalModal: React.FC<LegalModalProps> = ({ isOpen, onClose, type })
           </div>
           <button
             onClick={onClose}
-            className="p-1.5 text-stone-400 hover:text-stone-700 rounded-lg hover:bg-[#F3E6D5]/40 transition-colors"
+            className="p-1.5 text-stone-400 hover:text-theme-teal rounded-lg hover:bg-theme-soft-teal transition-colors"
             aria-label="Close modal"
           >
             <X className="w-5 h-5" />
@@ -89,7 +89,7 @@ export const LegalModal: React.FC<LegalModalProps> = ({ isOpen, onClose, type })
         </div>
 
         {/* Modal Footer */}
-        <div className="px-6 py-4 border-t border-[#F3E6D5] bg-[#FFF9F2] flex justify-end">
+        <div className="px-6 py-4 border-t border-theme-border bg-theme-soft-lemon flex justify-end">
           <Button variant="outline" size="sm" onClick={onClose}>
             Close
           </Button>

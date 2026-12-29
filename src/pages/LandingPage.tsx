@@ -9,7 +9,7 @@ import { Footer } from '../components/layout/Footer'
 
 export const LandingPage: React.FC = () => {
   return (
-    <div className="min-h-screen flex flex-col bg-[#FFF9F2] selection:bg-[#800020] selection:text-white">
+    <div className="theme-teal flex min-h-screen flex-col bg-theme-background selection:bg-theme-teal selection:text-white">
       <Navbar />
       <main className="flex-grow">
         <HeroSection />

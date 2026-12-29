@@ -30,3 +30,11 @@ If you are developing a production application, we recommend enabling type-aware
 ```
 
 See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+
+## Supabase career profiles
+
+Before using the authenticated onboarding dashboard, apply
+[`supabase/migrations/20261228000000_create_career_profiles.sql`](./supabase/migrations/20261228000000_create_career_profiles.sql)
+to the existing Supabase project in its SQL Editor. The migration creates the
+`career_profiles` table, enforces one profile per user, and enables row-level
+security so authenticated students can only read and modify their own profile.

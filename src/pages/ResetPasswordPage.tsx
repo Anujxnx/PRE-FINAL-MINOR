@@ -82,7 +82,7 @@ export const ResetPasswordPage: React.FC = () => {
         subtitle="This password reset link is invalid or has expired."
       >
         <div className="text-center py-4 space-y-4">
-          <div className="w-16 h-16 bg-[#F3E6D5] rounded-2xl border border-[#E5D4C0] flex items-center justify-center text-[#800020] mx-auto shadow-sm">
+          <div className="w-16 h-16 bg-theme-soft-teal rounded-2xl border border-theme-border flex items-center justify-center text-theme-teal mx-auto shadow-sm">
             <AlertCircle className="w-8 h-8" />
           </div>
 
@@ -168,7 +168,7 @@ export const ResetPasswordPage: React.FC = () => {
               value={newPassword}
               onChange={(e) => setNewPassword(e.target.value)}
               placeholder="••••••••••••"
-              className="w-full pl-9 pr-10 py-2.5 rounded-xl border border-[#F3E6D5] text-sm placeholder:text-stone-400 focus:outline-none focus:ring-2 focus:ring-[#800020] focus:border-[#800020] transition-all bg-white"
+              className="w-full pl-9 pr-10 py-2.5 rounded-xl border border-theme-border text-sm placeholder:text-stone-400 focus:outline-none focus:ring-2 focus:ring-theme-teal focus:border-theme-teal transition-all bg-white"
             />
             <button
               type="button"
@@ -196,7 +196,7 @@ export const ResetPasswordPage: React.FC = () => {
               value={confirmPassword}
               onChange={(e) => setConfirmPassword(e.target.value)}
               placeholder="••••••••••••"
-              className="w-full pl-9 pr-10 py-2.5 rounded-xl border border-[#F3E6D5] text-sm placeholder:text-stone-400 focus:outline-none focus:ring-2 focus:ring-[#800020] focus:border-[#800020] transition-all bg-white"
+              className="w-full pl-9 pr-10 py-2.5 rounded-xl border border-theme-border text-sm placeholder:text-stone-400 focus:outline-none focus:ring-2 focus:ring-theme-teal focus:border-theme-teal transition-all bg-white"
             />
             <button
               type="button"
@@ -216,7 +216,7 @@ export const ResetPasswordPage: React.FC = () => {
             variant="primary"
             size="md"
             disabled={loading}
-            className="w-full justify-center shadow-md shadow-[#800020]/20 hover:shadow-[#800020]/30"
+            className="w-full justify-center shadow-md shadow-theme-teal/20 hover:shadow-theme-teal/30"
           >
             {loading ? (
               <span className="flex items-center gap-2">

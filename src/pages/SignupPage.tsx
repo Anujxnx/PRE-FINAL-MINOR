@@ -97,21 +97,21 @@ export const SignupPage: React.FC = () => {
         subtitle="Almost there! Confirm your student email to activate your account."
       >
         <div className="text-center py-4 space-y-4">
-          <div className="w-16 h-16 bg-[#F3E6D5] rounded-2xl border border-[#E5D4C0] flex items-center justify-center text-[#800020] mx-auto shadow-sm">
+          <div className="w-16 h-16 bg-theme-soft-teal rounded-2xl border border-theme-border flex items-center justify-center text-theme-teal mx-auto shadow-sm">
             <Mail className="w-8 h-8" />
           </div>
 
           <div className="space-y-2">
-            <h3 className="font-bold text-stone-900 text-lg">Check your inbox</h3>
+            <h3 className="font-bold text-theme-text text-lg">Check your inbox</h3>
             <p className="text-sm text-stone-600 leading-relaxed max-w-sm mx-auto">
               We sent a verification link to{' '}
-              <strong className="text-stone-900 font-semibold">{email}</strong>.
+              <strong className="text-theme-text font-semibold">{email}</strong>.
               Click the link in the email to activate your Advisora account.
             </p>
           </div>
 
-          <div className="rounded-xl border border-[#F3E6D5] bg-[#FFF9F2] p-3.5 text-xs text-stone-600 text-left">
-            <p className="font-semibold text-stone-800 mb-1">Didn't receive an email?</p>
+          <div className="rounded-xl border border-theme-border bg-theme-soft-teal p-3.5 text-xs text-stone-600 text-left">
+            <p className="font-semibold text-theme-text mb-1">Didn't receive an email?</p>
             <p>Check your spam folder, or make sure your Supabase project email provider is configured.</p>
           </div>
 
@@ -160,7 +160,7 @@ export const SignupPage: React.FC = () => {
               value={fullName}
               onChange={(e) => setFullName(e.target.value)}
               placeholder="e.g. Aarav Patel"
-              className="w-full pl-9 pr-3 py-2.5 rounded-xl border border-[#F3E6D5] text-sm placeholder:text-stone-400 focus:outline-none focus:ring-2 focus:ring-[#800020] focus:border-[#800020] transition-all bg-white"
+              className="w-full pl-9 pr-3 py-2.5 rounded-xl border border-theme-border text-sm placeholder:text-stone-400 focus:outline-none focus:ring-2 focus:ring-theme-teal focus:border-theme-teal transition-all bg-white"
             />
           </div>
         </div>
@@ -180,7 +180,7 @@ export const SignupPage: React.FC = () => {
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               placeholder="student@example.com"
-              className="w-full pl-9 pr-3 py-2.5 rounded-xl border border-[#F3E6D5] text-sm placeholder:text-stone-400 focus:outline-none focus:ring-2 focus:ring-[#800020] focus:border-[#800020] transition-all bg-white"
+              className="w-full pl-9 pr-3 py-2.5 rounded-xl border border-theme-border text-sm placeholder:text-stone-400 focus:outline-none focus:ring-2 focus:ring-theme-teal focus:border-theme-teal transition-all bg-white"
             />
           </div>
         </div>
@@ -201,7 +201,7 @@ export const SignupPage: React.FC = () => {
               value={password}
               onChange={(e) => setPassword(e.target.value)}
               placeholder="••••••••••••"
-              className="w-full pl-9 pr-10 py-2.5 rounded-xl border border-[#F3E6D5] text-sm placeholder:text-stone-400 focus:outline-none focus:ring-2 focus:ring-[#800020] focus:border-[#800020] transition-all bg-white"
+              className="w-full pl-9 pr-10 py-2.5 rounded-xl border border-theme-border text-sm placeholder:text-stone-400 focus:outline-none focus:ring-2 focus:ring-theme-teal focus:border-theme-teal transition-all bg-white"
             />
             <button
               type="button"
@@ -229,7 +229,7 @@ export const SignupPage: React.FC = () => {
               value={confirmPassword}
               onChange={(e) => setConfirmPassword(e.target.value)}
               placeholder="••••••••••••"
-              className="w-full pl-9 pr-10 py-2.5 rounded-xl border border-[#F3E6D5] text-sm placeholder:text-stone-400 focus:outline-none focus:ring-2 focus:ring-[#800020] focus:border-[#800020] transition-all bg-white"
+              className="w-full pl-9 pr-10 py-2.5 rounded-xl border border-theme-border text-sm placeholder:text-stone-400 focus:outline-none focus:ring-2 focus:ring-theme-teal focus:border-theme-teal transition-all bg-white"
             />
             <button
               type="button"
@@ -249,14 +249,14 @@ export const SignupPage: React.FC = () => {
             id="terms"
             checked={acceptTerms}
             onChange={(e) => setAcceptTerms(e.target.checked)}
-            className="mt-1 h-4 w-4 rounded border-[#F3E6D5] text-[#800020] focus:ring-[#800020] cursor-pointer"
+            className="mt-1 h-4 w-4 rounded border-theme-border text-theme-teal focus:ring-theme-teal cursor-pointer"
           />
           <label htmlFor="terms" className="text-xs text-stone-600 cursor-pointer leading-relaxed">
             I agree to the{' '}
             <button
               type="button"
               onClick={() => setTermsModalOpen(true)}
-              className="text-[#800020] font-semibold hover:underline"
+              className="text-theme-teal font-semibold hover:underline"
             >
               Terms and Conditions
             </button>{' '}
@@ -271,7 +271,7 @@ export const SignupPage: React.FC = () => {
             variant="primary"
             size="md"
             disabled={loading}
-            className="w-full justify-center shadow-md shadow-[#800020]/20 hover:shadow-[#800020]/30"
+            className="w-full justify-center shadow-md shadow-theme-teal/20 hover:shadow-theme-teal/30"
           >
             {loading ? (
               <span className="flex items-center gap-2">
@@ -285,9 +285,9 @@ export const SignupPage: React.FC = () => {
         </div>
 
         {/* Login Switch */}
-        <div className="text-center text-xs text-stone-500 pt-3 border-t border-[#F3E6D5]">
+        <div className="text-center text-xs text-stone-500 pt-3 border-t border-theme-border">
           Already have an account?{' '}
-          <Link to="/login" className="text-[#800020] font-semibold hover:underline">
+          <Link to="/login" className="text-theme-teal font-semibold hover:underline">
             Log in here
           </Link>
         </div>
